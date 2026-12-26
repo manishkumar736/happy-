@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year 2027</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #030014, #10002b, #240046);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Background Stars */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#ffd700 1px, transparent 1px);
+    background-size: 50px 50px, 90px 90px;
+    opacity: 0.4;
+    z-index: -1;
+}
+
+/* Navbar */
+nav {
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+    border-bottom: 2px solid #ffd700;
+    font-size: 22px;
+    color: #ffd700;
+}
+
+/* Main Heading */
+h1 {
+    margin-top: 40px;
+    font-size: clamp(35px, 7vw, 75px);
+    color: #ffdf00;
+    text-shadow: 0 0 20px #ff00ff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff00ff;
+    }
+    to {
+        text-shadow: 0 0 35px #ffd700;
+    }
+}
+
+.year {
+    font-size: clamp(65px, 15vw, 150px);
+    font-weight: bold;
+    color: gold;
+    text-shadow: 0 0 25px orange;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Shayari Box */
+.shayari-box {
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.07);
+    border: 2px solid #ff00aa;
+    border-radius: 25px;
+    box-shadow: 0 0 25px #ff00aa;
+}
+
+.shayari {
+    font-size: clamp(18px, 4vw, 26px);
+    line-height: 1.8;
+    color: #fff;
+}
+
+.shayari span {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+/* Buttons */
+button {
+    padding: 15px 30px;
+    margin: 15px 8px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff0055, #ff00cc);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff00aa;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: gold;
+    color: black;
+}
+
+/* Surprise Message */
+#surprise {
+    display: none;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 600px;
+    font-size: 23px;
+    color: #ffd700;
+    line-height: 1.8;
+    animation: glow 1s infinite alternate;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    color: #ffd700;
+    font-size: 17px;
+}
+
+/* Fireworks */
+.firework {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: explode 1.5s ease-out forwards;
+}
+
+@keyframes explode {
+    0% {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--x), var(--y));
+        opacity: 0;
+    }
+}
+
+/* Heart */
+.heart {
+    color: red;
+    font-size: 30px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.4);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    👑 New Year Wishes ✨
+</nav>
+
+<h1>🎉 Happy New Year 🎉</h1>
+
+<div class="year">2027</div>
+
+<div class="shayari-box">
+
+    <div class="shayari">
+        Naya saal aapke liye <span>naye sapne</span> laaye,<br>
+        Har din khushi aur muskaan dilaye.<br>
+        Dukh, tension aur negativity door ho jaaye,<br>
+        Aapki zindagi hamesha khushiyon se bhar jaaye.<br><br>
+
+        <span>Happy New Year 2027!</span><br>
+
+        <i>
+        May this year bring success,<br>
+        love and happiness in your life.
+        </i>
+
+        <br><br>
+        <div class="heart">❤️</div>
+    </div>
+
+</div>
+
+<button onclick="showSurprise()">
+    🎁 Click For Surprise
+</button>
+
+<button onclick="fireworks()">
+    🎆 Celebrate
+</button>
+
+<button onclick="changeShayari()">
+    💌 Next Shayari
+</button>
+
+<div id="surprise">
+    🌹 Aapki har dua kubool ho,<br>
+    Aapka har sapna poora ho,<br>
+    Aane wala saal aapke liye,<br>
+    Khushiyon ka ek naya noor ho!<br><br>
+
+    ❤️ HAPPY NEW YEAR 2027 ❤️
+</div>
+
+<footer>
+    ⭐ Be Happy | 🏆 Achieve More | ❤️ Stay Blessed
+    <br><br>
+    Made with ❤️ by Manish
+</footer>
+
+<script>
+
+// Surprise Message
+function showSurprise() {
+    let msg = document.getElementById("surprise");
+
+    if (msg.style.display === "block") {
+        msg.style.display = "none";
+    } else {
+        msg.style.display = "block";
+        fireworks();
+    }
+}
+
+// Fireworks Animation
+function fireworks() {
+
+    const colors = [
+        "#ff0000",
+        "#ffd700",
+        "#00ffff",
+        "#ff00ff",
+        "#00ff00"
+    ];
+
+    for (let i = 0; i < 60; i++) {
+
+        let fire = document.createElement("div");
+
+        fire.className = "firework";
+
+        fire.style.left = Math.random() * window.innerWidth + "px";
+        fire.style.top = Math.random() * window.innerHeight + "px";
+
+        fire.style.background =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        fire.style.boxShadow = "0 0 10px " + fire.style.background;
+
+        fire.style.setProperty("--x",
+            (Math.random() - 0.5) * 300 + "px");
+
+        fire.style.setProperty("--y",
+            (Math.random() - 0.5) * 300 + "px");
+
+        document.body.appendChild(fire);
+
+        setTimeout(() => {
+            fire.remove();
+        }, 1500);
+    }
+}
+
+// Shayari Change
+const shayaris = [
+
+    `Naye saal ki nayi kahani ho,
+    Har chehre par muskaan purani ho.
+    Khushiyon se bhara rahe jeevan,
+    Har din ek nayi jawani ho.`,
+
+    `Chand taaron se saja ho aapka jahaan,
+    Khushiyon se bhara ho aapka aashiyaan.
+    Naya saal laaye itni khushiyaan,
+    Ki bhool jaao saare gham aur pareshaniyan.`,
+
+    `Har khwaab aapka poora ho,
+    Har din aapka suhana ho.
+    Is naye saal mein bas itni dua,
+    Aapka har pal khushiyon ka fasana ho.`,
+
+    `Guzre saal ko bhool jaayein,
+    Naye sapno ko gale lagaayein.
+    Khushiyon ki barsaat ho,
+    Happy New Year ki saugaat ho!`
+];
+
+let index = 0;
+
+function changeShayari() {
+
+    index++;
+
+    if (index >= shayaris.length) {
+        index = 0;
+    }
+
+    document.querySelector(".shayari").innerHTML =
+        shayaris[index].replace(/\n/g, "<br>");
+
+    fireworks();
+}
+
+// Automatic Fireworks
+setInterval(fireworks, 4000);
+
+</script>
+
+</body>
+</html>
